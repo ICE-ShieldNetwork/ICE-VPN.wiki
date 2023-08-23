@@ -21,49 +21,49 @@ Android APK(加下载链接)
 
 ### 2.1 点击打开ICE VPN
 
-![](https://easylink.cc/sanoio)
+<a href="https://sm.ms/image/gmEXZRKQB6Mae4u" target="_blank"><img src="https://s2.loli.net/2023/08/23/gmEXZRKQB6Mae4u.png" ></a>)
+
 
  
 ### 2.2 点击“连接”
 
-![](https://easylink.cc/yyh5gn)
+<a href="https://sm.ms/image/fvezwKJ6xyi7HFQ" target="_blank"><img src="https://s2.loli.net/2023/08/23/fvezwKJ6xyi7HFQ.png" ></a>)
 
 ### 2.3 点击“确定”
 
-![](https://easylink.cc/sgkwnk)
+<a href="https://sm.ms/image/RY8D6ivLz1s7aQy" target="_blank"><img src="https://s2.loli.net/2023/08/23/RY8D6ivLz1s7aQy.png" ></a>)
 
 ### 2.4 恭喜您，已成功连接！ 
 
-![](https://easylink.cc/s8evpq)
+![](<a href="https://sm.ms/image/Iwd1nVTO2eDPRGy" target="_blank"><img src="https://s2.loli.net/2023/08/23/Iwd1nVTO2eDPRGy.png" ></a>)
 
 ## 轻松注册
 
 ### 3.1 点击“设置”
 
-
+<a href="https://sm.ms/image/okzYQJfRhSic24e" target="_blank"><img src="https://s2.loli.net/2023/08/23/okzYQJfRhSic24e.png" ></a>)
 
 ### 3.2 点击“注册”
 
-
+<a href="https://sm.ms/image/h4FEmYVKbwWp3qz" target="_blank"><img src="https://s2.loli.net/2023/08/23/h4FEmYVKbwWp3qz.png" ></a>)
 
 ### 3.3 填写邮箱、密码、推荐人（如有）后，点击注册
-
+<a href="https://sm.ms/image/qZpbHBRcVvWsYGt" target="_blank"><img src="https://s2.loli.net/2023/08/23/qZpbHBRcVvWsYGt.png" ></a>)
 
 
 ### 3.4 填写邮箱收到的密码后，点击“继续”
 
-
+<a href="https://sm.ms/image/pxm9brszvBGT6d7" target="_blank"><img src="https://s2.loli.net/2023/08/23/pxm9brszvBGT6d7.png" ></a>)
 
 ### 3.5 恭喜你，注册成功，并直接登录！
 
-
-
+<a href="https://sm.ms/image/PybgNDrvGI562pf" target="_blank"><img src="https://s2.loli.net/2023/08/23/PybgNDrvGI562pf.png" ></a>)
 
 ## 创建钱包
 
 ### 4.1 创建以太坊钱包
 
-
+<a href="https://sm.ms/image/ejEXYDG2dUT5Qpq" target="_blank"><img src="https://s2.loli.net/2023/08/23/ejEXYDG2dUT5Qpq.png" ></a>)
 
 4.1.1 点击“钱包”
 
