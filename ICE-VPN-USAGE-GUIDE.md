@@ -124,4 +124,4 @@ Android APK(加下载链接)
 
 ### 5.4 好友下载vpn并填写邀请码之后，即可获得每日30分钟免费时长！
 
-![](<a href="https://sm.ms/image/BXvf8JIhk3wamDi" target="_blank"><img src="https://s2.loli.net/2023/08/23/BXvf8JIhk3wamDi.png" ></a>)
+<a href="https://sm.ms/image/BXvf8JIhk3wamDi" target="_blank"><img src="https://s2.loli.net/2023/08/23/BXvf8JIhk3wamDi.png" ></a>)
