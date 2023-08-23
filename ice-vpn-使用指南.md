@@ -112,8 +112,16 @@ Android APK(加下载链接)
 ## 邀请用户，获取免费时长
 ### 5.1 点击“设置”
 
-5.2 点击“邀请记录”
+<a href="https://sm.ms/image/8LjWHatrFGbNY7z" target="_blank"><img src="https://s2.loli.net/2023/08/23/8LjWHatrFGbNY7z.png" ></a>)
 
-5.3 点击“分享二维码”或“分享连接”邀请好友
+### 5.2 点击“邀请记录”
 
-5.4 好友下载vpn并填写邀请码之后，即可获得每日30分钟免费时长！
+<a href="https://sm.ms/image/Caeg3IhUqASd8tW" target="_blank"><img src="https://s2.loli.net/2023/08/23/Caeg3IhUqASd8tW.png" ></a>)
+
+### 5.3 点击“分享二维码”或“分享连接”邀请好友
+
+<a href="https://sm.ms/image/9U87oGVgcmyWOpa" target="_blank"><img src="https://s2.loli.net/2023/08/23/9U87oGVgcmyWOpa.png" ></a>)
+
+### 5.4 好友下载vpn并填写邀请码之后，即可获得每日30分钟免费时长！
+
+![](<a href="https://sm.ms/image/BXvf8JIhk3wamDi" target="_blank"><img src="https://s2.loli.net/2023/08/23/BXvf8JIhk3wamDi.png" ></a>)
