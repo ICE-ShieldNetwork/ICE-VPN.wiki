@@ -48,6 +48,7 @@ Android APK(加下载链接)
 <a href="https://sm.ms/image/h4FEmYVKbwWp3qz" target="_blank"><img src="https://s2.loli.net/2023/08/23/h4FEmYVKbwWp3qz.png" ></a>)
 
 ### 3.3 填写邮箱、密码、推荐人（如有）后，点击注册
+
 <a href="https://sm.ms/image/qZpbHBRcVvWsYGt" target="_blank"><img src="https://s2.loli.net/2023/08/23/qZpbHBRcVvWsYGt.png" ></a>)
 
 
@@ -73,35 +74,43 @@ Android APK(加下载链接)
 
 ### 4.1.3 点击“导入钱包”
 
-<a href="https://sm.ms/image/hSNC3WgZHkJaLp6" target="_blank"><img src="https://s2.loli.net/2023/08/23/hSNC3WgZHkJaLp6.png" ></a>))
+<a href="https://sm.ms/image/mMwQ4VEHh7gU5SO" target="_blank"><img src="https://s2.loli.net/2023/08/23/mMwQ4VEHh7gU5SO.png" ></a>)
 
 ### 4.1.4 填写助记词或私钥，并填写钱包名称，完成后点击“确认”
 
-<a href="https://sm.ms/image/ctF9Wju6ylU5RxH" target="_blank"><img src="https://s2.loli.net/2023/08/23/ctF9Wju6ylU5RxH.png" ></a>))
+<a href="https://sm.ms/image/bmlTgukDxIBoPK5" target="_blank"><img src="https://s2.loli.net/2023/08/23/bmlTgukDxIBoPK5.png" ></a>)
 
 ### 4.1.5 恭喜您，您的以太坊钱包导入成功！
 
-(<a href="https://sm.ms/image/mMwQ4VEHh7gU5SO" target="_blank"><img src="https://s2.loli.net/2023/08/23/mMwQ4VEHh7gU5SO.png" ></a>))
+<a href="https://sm.ms/image/x9m2NozvcjYa3ny" target="_blank"><img src="https://s2.loli.net/2023/08/23/x9m2NozvcjYa3ny.png" ></a>)
 
 ## 4.2 创建钱包
-
 ### 4.2.1 点击“钱包”
 
-![](<a href="https://sm.ms/image/bmlTgukDxIBoPK5" target="_blank"><img src="https://s2.loli.net/2023/08/23/bmlTgukDxIBoPK5.png" ></a>))
+<a href="https://sm.ms/image/aiuSNU9sPovRqwd" target="_blank"><img src="https://s2.loli.net/2023/08/23/aiuSNU9sPovRqwd.png" ></a>)
 
-4.2.2 点击“创建钱包”
+### 4.2.2 点击“创建钱包”
 
-4.2.3 设置钱包名称，点击“继续”
+<a href="https://sm.ms/image/hZmnexBQJIvr7TM" target="_blank"><img src="https://s2.loli.net/2023/08/23/hZmnexBQJIvr7TM.png" ></a>)
 
-4.2.4 备份助记词（重点！！！），备份后点击验证助记词
+### 4.2.3 设置钱包名称，点击“继续”
 
-4.2.5 按照助记词顺序填写表格
+<a href="https://sm.ms/image/4wqc8P2tiyxZElS" target="_blank"><img src="https://s2.loli.net/2023/08/23/4wqc8P2tiyxZElS.png" ></a>
 
-4.2.6 恭喜您，您的钱包创建成功！
+### 4.2.4 备份助记词（重点！！！），备份后点击验证助记词
 
-邀请用户，获取免费时长
+<a href="https://sm.ms/image/1JulqRSHxEiFUZW" target="_blank"><img src="https://s2.loli.net/2023/08/23/1JulqRSHxEiFUZW.png" ></a>)
 
-5.1 点击“设置”
+### 4.2.5 按照助记词顺序填写表格
+
+<a href="https://sm.ms/image/n9rj6MG4HgsmczT" target="_blank"><img src="https://s2.loli.net/2023/08/23/n9rj6MG4HgsmczT.png" ></a>)
+
+### 4.2.6 恭喜您，您的钱包创建成功！
+
+<a href="https://sm.ms/image/eSm9OywoiuTFWV1" target="_blank"><img src="https://s2.loli.net/2023/08/23/eSm9OywoiuTFWV1.png" ></a>)
+
+## 邀请用户，获取免费时长
+### 5.1 点击“设置”
 
 5.2 点击“邀请记录”
 
